@@ -1,0 +1,13 @@
+Simple wireframe (top-down):
+
+[header: logo | nav links]
+[hero: large product image | headline + CTA]
+[about: figure + text + color options]
+[products: grid of cards]
+[gallery: 3-column images]
+[blog: list of posts]
+[contact: multi-field form]
+[map: embedded map + video]
+[footer: newsletter + social]
+
+Sketch notes: keep >16px base font, high contrast CTA, keyboard-focusable controls.

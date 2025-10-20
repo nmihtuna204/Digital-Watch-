@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Bailo</title>
+    <meta name="description" content="Contact Bailo: support, feedback and booking.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="logo"><a href="index.html"><span class="logo-circle"></span> Bailo</a></div>
+                <ul class="menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h1 class="title">Contact & Booking</h1>
+                <h2 class="subtitle">Send us a message or book a demo</h2>
+            </div>
+
+            <form id="fullForm" action="#" novalidate>
+                <fieldset>
+                    <legend>Personal information</legend>
+
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" required aria-required="true" class="form-control">
+
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required aria-required="true" class="form-control">
+
+                    <label for="password">Create a password</label>
+                    <input id="password" name="password" type="password" minlength="8" required aria-required="true" class="form-control" placeholder="At least 8 characters">
+
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" type="tel" pattern="[0-9\-\s()+]{7,20}" class="form-control">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Booking & preferences</legend>
+
+                    <label for="date">Preferred date</label>
+                    <input id="date" name="date" type="date" min="2025-01-01" class="form-control">
+
+                    <label for="quantity">Number of items</label>
+                    <input id="quantity" name="quantity" type="number" min="1" max="10" step="1" value="1" class="form-control">
+
+                    <label for="color">Color choice</label>
+                    <input id="color" name="color" type="color" value="#29B864" class="form-control" style="height:48px; width:60px;">
+
+                    <label>Accessories</label>
+                    <div>
+                        <label><input type="checkbox" name="accessories" value="strap"> Extra strap</label>
+                        <label><input type="checkbox" name="accessories" value="charger"> Charger</label>
+                    </div>
+
+                    <label>Delivery</label>
+                    <div>
+                        <label><input type="radio" name="delivery" value="standard" checked> Standard</label>
+                        <label><input type="radio" name="delivery" value="express"> Express</label>
+                    </div>
+
+                    <label for="model">Choose model</label>
+                    <select id="model" name="model" class="form-control">
+                        <optgroup label="Classic">
+                            <option value="classic-small">Classic Small</option>
+                            <option value="classic-large">Classic Large</option>
+                        </optgroup>
+                        <optgroup label="Sport">
+                            <option value="sport">Sport Edition</option>
+                            <option value="sport-pro">Sport Pro</option>
+                        </optgroup>
+                    </select>
+
+                    <label for="ref">Model reference (datalist)</label>
+                    <input id="ref" name="ref" list="refs" class="form-control">
+                    <datalist id="refs">
+                        <option value="B-1001"></option>
+                        <option value="S-2024"></option>
+                        <option value="L-3300"></option>
+                    </datalist>
+
+                    <label for="file">Upload ID (file)</label>
+                    <input id="file" name="file" type="file" accept="image/*,.pdf" class="form-control">
+
+                    <input type="hidden" name="form-version" value="v1">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Message</legend>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" class="form-control"></textarea>
+
+                    <label for="range">How excited are you? <output id="rangeOut">5</output></label>
+                    <input id="range" name="range" type="range" min="0" max="10" step="1" value="5" class="form-control">
+
+                    <label for="priceMeter">Estimated budget</label>
+                    <meter id="priceMeter" min="0" max="1000" value="250">$250</meter>
+
+                    <!-- Progress element (bonus) shown during simulated submit -->
+                    <label for="submitProgress" style="display:block; margin-top:12px;">Submission progress</label>
+                    <progress id="submitProgress" value="0" max="100" style="width:100%; display:block; margin-top:6px;" aria-hidden="true"></progress>
+
+                    <div style="margin-top:16px;">
+                        <button id="submitBtn" type="submit" class="btn1">Submit</button>
+                        <button type="reset" class="btn1" style="background:transparent; color:var(--main-color); border:1px solid var(--main-color);">Reset</button>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+    </main>
+
+    <footer class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="left-col">
+                    <div class="logo"><a href="index.html"><span class="logo-circle"></span> Bailo</a></div>
+                    <p class="left-text">&copy; 2024 Bailo. All rights reserved.</p>
+                </div>
+
+                <div class="right-col">
+                    <h1>Contact</h1>
+                    <div class="border"></div>
+                    <p>For wholesale or press inquiries, email hello@bailo.example</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/form.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
